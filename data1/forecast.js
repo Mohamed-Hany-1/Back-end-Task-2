@@ -1,9 +1,9 @@
 const request = require("request")
 
-const forecast =(latitude , longtitude , callback) =>{
+const forecast =(latitude , longitude , callback) =>{
 
 
-const url = "https://api.weatherapi.com/v1/current.json?key=43faab1538ad4f4c85c195516262711&q=" + latitude + "," + longtitude
+const url = "https://api.weatherapi.com/v1/current.json?key=43faab1538ad4f4c85c195516262711&q=" + latitude + "," + longitude
 
 request ({url , json : true} , (error , response) => {
     
